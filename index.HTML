@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b13">
+  <meta name="description" content="Open an animated pack and discover your next favorite fantasy collectible card.">
+  <meta property="og:title" content="Mythic Vault — Card Opening">
+  <meta property="og:description" content="Open an animated pack and discover your next favorite fantasy collectible card.">
+  <meta property="og:type" content="website">
+  <title>Mythic Vault — Card Opening</title>
+  <link rel="stylesheet" href="style.CSS">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to card opening</a>
+  <div class="page-shell">
+    <header class="topbar" id="top">
+      <a class="brand" href="#top" aria-label="Mythic Vault home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>MYTHIC<span class="brand-light">VAULT</span></span>
+      </a>
+      <div class="collection-count" aria-live="polite" aria-atomic="true">
+        <span class="count-dot" aria-hidden="true"></span>
+        <span><strong id="cards-opened">0</strong> / 192 cards collected</span>
+      </div>
+      <nav class="top-nav" aria-label="Page sections">
+        <a href="#features">Features</a>
+        <a href="#collection">Collection</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span></span> SEASON 01 &nbsp;·&nbsp; THE ASTRAL AGE</p>
+        <h1 id="page-title">A little <span>mystery.</span><br>A lot of magic.</h1>
+        <p class="intro-copy">Every pack holds a legend. Tear it open and see who finds you.</p>
+      </section>
+
+      <section class="opening-stage" aria-label="Card pack opening" aria-describedby="stage-hint">
+        <div class="ambient ambient-left" aria-hidden="true"></div>
+        <div class="ambient ambient-right" aria-hidden="true"></div>
+        <div class="sparkle sparkle-one" aria-hidden="true">✧</div>
+        <div class="sparkle sparkle-two" aria-hidden="true">✦</div>
+        <div class="sparkle sparkle-three" aria-hidden="true">✧</div>
+
+        <div class="pack-wrap" id="pack-wrap">
+          <div class="pack" id="pack" aria-hidden="true">
+            <div class="pack-seal"></div>
+            <div class="pack-topline"></div>
+            <div class="pack-art">
+              <span class="pack-orbit orbit-one"></span>
+              <span class="pack-orbit orbit-two"></span>
+              <span class="pack-glyph">✦</span>
+              <span class="pack-stars">· &nbsp; ✧ &nbsp; ·</span>
+            </div>
+            <div class="pack-title">ASTRAL<br><span>RELICS</span></div>
+            <div class="pack-subtitle">COLLECTOR'S EDITION</div>
+            <div class="pack-bottomline"></div>
+            <span class="pack-corner corner-tl"></span>
+            <span class="pack-corner corner-tr"></span>
+            <span class="pack-corner corner-bl"></span>
+            <span class="pack-corner corner-br"></span>
+          </div>
+          <div class="pack-shadow" aria-hidden="true"></div>
+        </div>
+
+        <div class="revealed-card" id="revealed-card" aria-live="polite" aria-atomic="true" hidden>
+          <div class="collectible" id="collectible">
+            <div class="card-frame">
+              <div class="card-art" id="card-art">
+                <span class="card-orbit"></span>
+                <span class="card-sigil" id="card-sigil" aria-hidden="true">✦</span>
+                <span class="card-art-label" id="card-art-label"></span>
+              </div>
+              <div class="card-info">
+                <div class="card-heading">
+                  <h2 id="card-name"></h2>
+                  <span class="card-mana" id="card-mana"></span>
+                </div>
+                <p class="card-type" id="card-type"></p>
+                <div class="card-divider"></div>
+                <p class="card-quote" id="card-quote"></p>
+                <div class="card-footer">
+                  <span class="rarity" id="card-rarity"></span>
+                  <span class="card-power" id="card-power"></span>
+                </div>
+                <button class="card-action" id="share-card" type="button" aria-label="Share this card">Share card ↗</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="stage-hint" id="stage-hint">YOUR NEXT LEGEND IS WAITING</p>
+        <p class="sr-only" id="announcement" role="status"></p>
+      </section>
+
+      <div class="action-area">
+        <button class="open-button" id="open-button" type="button" aria-controls="revealed-card" aria-describedby="button-note">
+          <span class="button-icon" aria-hidden="true">✦</span>
+          <span id="button-label">OPEN YOUR PACK</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="button-note" id="button-note">One pack. One surprise. All yours.</p>
+      </div>
+
+      <section class="rarity-legend" aria-label="Possible card rarities and drop chances">
+        <span class="legend-label">INSIDE THE PACK</span>
+        <span class="legend-item"><i class="legend-dot common"></i> Common <strong>54%</strong></span>
+        <span class="legend-item"><i class="legend-dot rare"></i> Rare <strong>32%</strong></span>
+        <span class="legend-item"><i class="legend-dot mythic"></i> Mythic <strong>13%</strong></span>
+        <span class="legend-item"><i class="legend-dot legendary"></i> Legendary <strong>1%</strong></span>
+      </section>
+
+      <section class="features" id="features" aria-labelledby="features-title">
+        <p class="eyebrow features-eyebrow">MADE FOR THE MAGIC</p>
+        <h2 id="features-title">The experience</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">✦</span>
+            <h3>192 cards to discover</h3>
+            <p>Collect 100 Common, 37 Rare, 35 Mythic, and 20 Legendary cards.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">✧</span>
+            <h3>A satisfying reveal</h3>
+            <p>Watch the foil pack open, then tilt your card to catch its magical glow.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">◈</span>
+            <h3>Four rarity tiers</h3>
+            <p>Chase Common, Rare, Mythic, and Legendary cards with clear odds.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">⌕</span>
+            <h3>Your collection, saved</h3>
+            <p>Track discoveries on this device, search cards, and filter by rarity.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="collection" id="collection" aria-labelledby="collection-title">
+        <div class="collection-heading">
+          <div>
+            <p class="eyebrow collection-eyebrow">YOUR DISCOVERIES</p>
+            <h2 id="collection-title">The collection</h2>
+          </div>
+          <span class="collection-total" id="collection-total">0 / 192</span>
+        </div>
+        <progress class="collection-progress" id="collection-progress" max="192" value="0" aria-label="Cards collected"></progress>
+        <p class="collection-feedback" id="collection-feedback" role="status" aria-live="polite">Your discoveries will appear here and stay saved on this device.</p>
+        <div class="collection-tools">
+          <label class="collection-search-label" for="collection-search">Find a card
+            <input id="collection-search" type="search" placeholder="Search your collection">
+          </label>
+          <label class="collection-filter-label" for="collection-filter">Rarity
+            <select id="collection-filter">
+              <option value="all">All rarities</option>
+              <option value="common">Common</option>
+              <option value="rare">Rare</option>
+              <option value="mythic">Mythic</option>
+              <option value="legendary">Legendary</option>
+            </select>
+          </label>
+          <button class="clear-collection" id="clear-collection" type="button" disabled>Clear collection</button>
+        </div>
+        <ul class="collection-list" id="collection-list" aria-label="Collected cards"></ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>AN UNIVERSE IN EVERY CARD</span>
+      <span>✦ &nbsp; MADE OF STARDUST &nbsp; ✦</span>
+    </footer>
+  </div>
+  <noscript><p class="noscript-message">Enable JavaScript to open packs and save your card collection.</p></noscript>
+  <script src="script.JS"></script>
+</body>
+</html>
